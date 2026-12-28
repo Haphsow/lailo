@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stop drinking, Лайло</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#ffd000">
+<meta property="og:title" content="Stop drinking, Лайло">
+<meta property="og:description" content="Keep out. Нажми, чтобы открыть">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;700&family=Fira+Sans+Extra+Condensed:wght@800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--w:#f1f3f2;--k:#141414;--y:#ffd000;--r:#c4071b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:auto}
+body{margin:0;background:var(--w);color:var(--k);font:17px/1.55 "Golos Text",Arial,sans-serif;overflow-x:clip}
+body.shut{overflow:hidden;height:100dvh}
+h1,h2,h3,.big{font-family:"Fira Sans Extra Condensed",Impact,sans-serif;font-weight:900;line-height:.92;margin:0;text-wrap:balance}
+h2{font-size:clamp(52px,8vw,112px)}h3{font-size:34px;font-weight:800;line-height:1}
+p{margin:0;max-width:62ch}
+.in{max-width:1240px;margin:auto;padding:clamp(72px,10vw,136px) clamp(18px,4vw,40px)}
+.lead{font-size:clamp(18px,1.7vw,21px);margin-top:22px}
+a{color:inherit;text-underline-offset:3px}:focus-visible{outline:4px solid #1446ff;outline-offset:-4px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* обложка */
+#cover{position:fixed;inset:0;z-index:50;width:100%;height:100dvh;border:0;padding:0;background:var(--y);cursor:pointer;display:block;-webkit-tap-highlight-color:transparent}
+#cover.flow{background:none;pointer-events:none}
+#cover canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+#cover span{position:absolute;left:0;right:0;top:40%;text-align:center;font:900 60px Impact,sans-serif;opacity:0}
+</style></head><body class="shut">
+<button id="cover" type="button" aria-label="Keep out. Stop drinking, Лайло. Нажми, чтобы открыть сайт"><canvas id="cv"></canvas></button>
+
+<style>
+#scene{height:560vh;position:relative}
+.stick{position:sticky;top:0;height:100vh;height:100lvh;overflow:hidden}
+#stop{position:absolute;inset:0;display:flex;justify-content:center;gap:17vw;align-items:flex-start;padding-top:9vh;font:900 min(37vw,72vh)/.8 "Fira Sans Extra Condensed",Impact,sans-serif;will-change:transform}
+#b{position:absolute;inset:0;width:100%;height:100%}
+.cap{position:absolute;left:clamp(18px,4vw,64px);bottom:9vh;width:min(27vw,400px);opacity:0}
+.cap.rt{left:auto;right:clamp(18px,4vw,64px)}
+.cap .big{font-size:clamp(40px,5vw,76px)}.cap p:last-child{margin-top:14px}
+#c0{bottom:5vh;width:min(18vw,300px)}#c0 .big{font-size:clamp(30px,3.4vw,56px)}
+.tp{position:absolute;left:-10vw;width:120vw;height:clamp(54px,8vw,104px);background:var(--y);border-block:clamp(5px,.7vw,9px) solid var(--k);display:flex;align-items:center;overflow:hidden;white-space:nowrap;will-change:transform;box-shadow:0 10px 22px rgb(0 0 0/.22)}
+.tp b,.band b{font:900 clamp(38px,5.9vw,78px)/1 "Fira Sans Extra Condensed",Impact,sans-serif;padding-inline:.35em;flex:none}
+.tp i,.band i{flex:none;width:1.4em;height:100%;font-size:clamp(38px,5.9vw,78px);background:repeating-linear-gradient(105deg,var(--k) 0 .2em,transparent .2em .42em)}
+.band{background:var(--y);border-block:9px solid var(--k);height:clamp(60px,8vw,104px);display:flex;align-items:center;overflow:hidden;white-space:nowrap}
+@media(max-width:760px){
+#stop{align-items:flex-start;padding-top:5vh;gap:0;font-size:46vw}
+.cap,.cap.rt{left:18px;right:18px;width:auto;bottom:max(5vh,28px)}.cap .big{font-size:44px}#c0{width:auto;bottom:max(5vh,28px)}#c0 .big{font-size:44px}.cap p:last-child{margin-top:8px;font-size:16px}}
+</style>
+<main>
+<section id="scene" aria-label="Бутылка алкоголя, крест на которой превращается в оградительную ленту">
+<div class="stick">
+<div id="stop" aria-hidden="true"><span>СТ</span><span>ОП</span></div>
+<div class="tp" data-r="-9" data-y="24" data-d="-1"></div><div class="tp" data-r="7" data-y="70" data-d="1"></div>
+<canvas id="b"></canvas>
+<div class="tp" data-r="11" data-y="36" data-d="1"></div><div class="tp" data-r="-6" data-y="80" data-d="-1"></div>
+<div class="cap" id="c0"><h1 class="big">Лайло, листай вниз</h1><p>Крест сомкнётся вокруг бутылки и станет лентой.</p></div>
+<div class="cap rt" id="c1"><p class="big">Внутри этанол</p><p>Токсичное вещество, которое действует на мозг и вызывает зависимость.</p></div>
+<div class="cap" id="c2"><p class="big">Безопасной дозы нет</p><p>Так пишет ВОЗ: риск начинается с малого и растёт с каждой порцией.</p></div>
+</div></section>
+
+<style>
+#night{background:var(--y)}
+.steps{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;align-items:end}
+.steps li{background:var(--k);color:#fff;padding:20px 18px;display:flex;flex-direction:column;gap:12px;min-height:calc(230px + var(--n)*62px)}
+.steps li:last-child{background:var(--r)}
+.steps p{font-size:16px;line-height:1.45}
+@media(max-width:900px){.steps{grid-template-columns:minmax(0,1fr)}.steps li{min-height:0;width:calc(64% + var(--n)*9%)}}
+</style>
+<section id="night"><div class="in">
+<h2>Что делает один вечер</h2>
+<p class="lead">Чем больше выпито и чем быстрее, тем дальше по этой лестнице. Где окажется конкретный человек, заранее не угадать: влияют вес, пол, еда, лекарства и здоровье.</p>
+<ol class="steps">
+<li style="--n:0"><h3>Тормоза слабеют</h3><p>Кажется, что всё под контролем. Решения уже рискованнее обычного.</p></li>
+<li style="--n:1"><h3>Реакция падает</h3><p>Хуже координация и внимание. Отсюда аварии, падения, ожоги и драки.</p></li>
+<li style="--n:2"><h3>Память рвётся</h3><p>Мозг перестаёт записывать события. Человек ходит и говорит, а утром не помнит часть вечера.</p></li>
+<li style="--n:3"><h3>Тело отравлено</h3><p>Рвота, спутанность, холодная кожа. Рвотный рефлекс слабеет, и можно захлебнуться.</p></li>
+<li style="--n:4"><h3>Дыхание гаснет</h3><p>Алкоголь подавляет центры, которые управляют дыханием и сердцем. Возможны кома и смерть. С опиоидами, снотворными и успокоительными это наступает от меньших доз.</p></li>
+</ol></div></section>
+
+<style>
+.org{margin:60px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,5vw,80px)}
+.org div{border-top:5px solid var(--k);padding:20px 0 38px}
+.org dt{font:900 clamp(44px,5vw,68px)/.95 "Fira Sans Extra Condensed",Impact,sans-serif}.org dd{margin:10px 0 0}
+@media(max-width:700px){.org{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="years"><div class="in">
+<h2>Что делают годы</h2>
+<p class="lead">ВОЗ связывает алкоголь более чем с 200 болезнями, травмами и нарушениями здоровья.</p>
+<dl class="org">
+<div><dt>Печень</dt><dd>Жировая болезнь, затем алкогольный гепатит и цирроз. Долго не болит, поэтому проблему часто находят поздно.</dd></div>
+<div><dt>Рак</dt><dd>Семь видов: рот, глотка, гортань, пищевод, печень, кишечник и молочная железа. Алкоголь в одной группе канцерогенов с табаком и асбестом.</dd></div>
+<div><dt>Сердце</dt><dd>Высокое давление, нарушения ритма, инсульт, ослабление сердечной мышцы.</dd></div>
+<div><dt>Мозг</dt><dd>Страдают память, внимание и сон. При тяжёлом употреблении с нехваткой витамина B1 возможно стойкое поражение мозга.</dd></div>
+<div><dt>Психика</dt><dd>Тревога и депрессия усиливаются. Алкоголь на час приглушает их, а потом возвращает сильнее.</dd></div>
+<div><dt>Живот</dt><dd>Гастрит, кровотечения и воспаление поджелудочной железы, иногда смертельное.</dd></div>
+<div><dt>Беременность</dt><dd>Выше риск выкидыша, мертворождения и преждевременных родов. У ребёнка возможны врождённые нарушения развития на всю жизнь.</dd></div>
+<div><dt>Жизнь вокруг</dt><dd>Ссоры дома, проблемы на работе, долги. Вред достаётся и тем, кто сам не пьёт.</dd></div>
+</dl></div></section>
+
+<style>
+#num{background:var(--r);color:#fff}
+#num .big{font-size:clamp(120px,27vw,390px);line-height:.78;white-space:nowrap}
+#num h2{margin-top:clamp(40px,6vw,84px)}
+.split{display:flex;gap:6px;margin:56px 0 0;padding:0;list-style:none}
+.split li{background:#fff;color:var(--k);padding:16px 16px 20px;flex:var(--f) 1 0}
+.split b{display:block;white-space:nowrap;font:900 clamp(28px,2.7vw,44px)/1.1 "Fira Sans Extra Condensed",Impact,sans-serif}
+@media(max-width:700px){.split{flex-direction:column}.split li{flex:none;width:calc(var(--f)*6.25%);min-width:46%}}
+</style>
+<section id="num"><div class="in">
+<p class="big">2,6 млн</p><h2>смертей за один год</h2>
+<p class="lead">Столько жизней алкоголь забрал в мире в 2019 году. Самая высокая доля таких смертей, 13%, у людей от 20 до 39 лет.</p>
+<ul class="split"><li style="--f:16"><b>1,6 млн</b>Сердце, рак, печень и другие неинфекционные болезни</li><li style="--f:7"><b>700 тыс.</b>Травмы, включая аварии</li><li style="--f:3"><b>300 тыс.</b>Инфекции</li></ul>
+</div></section>
+
+<style>
+#dep .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end}
+.loop{list-style:none;margin:60px 0 0;padding:0}
+.loop li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:8px 40px;padding:20px 24px;margin-left:calc(var(--n)*3.2%);background:var(--k);color:#fff;border-bottom:6px solid var(--w)}
+.loop li:nth-child(even){background:var(--y);color:var(--k)}
+.signs{margin-top:84px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
+.signs p{margin-top:10px}#dep .note{margin-top:44px;font-weight:700;font-size:20px}
+@media(max-width:760px){#dep .top,.signs,.loop li{grid-template-columns:minmax(0,1fr)}.loop li{padding:18px}}
+</style>
+<section id="dep"><div class="in">
+<div class="top"><h2>Как затягивает зависимость</h2><p class="lead">Это болезнь, а не слабый характер. С алкогольной зависимостью живут около 209 миллионов человек, а подкрадывается она постепенно.</p></div>
+<ol class="loop">
+<li style="--n:0"><h3>Награда</h3><p>Алкоголь вызывает всплеск удовольствия. Мозг запоминает короткий путь к нему.</p></li>
+<li style="--n:1"><h3>Привычка</h3><p>Стресс, праздник, скука, пятница: повод связывается с выпивкой.</p></li>
+<li style="--n:2"><h3>Нужно больше</h3><p>Прежняя доза уже не действует. «Не пьянею» означает привыкание, а не крепкое здоровье.</p></li>
+<li style="--n:3"><h3>Без него плохо</h3><p>Дрожь, пот, тревога, бессонница. Человек пьёт уже не ради радости, а чтобы стало терпимо.</p></li>
+<li style="--n:4"><h3>Всё вокруг бутылки</h3><p>Учёба, работа, друзья и здоровье отходят на второй план.</p></li>
+</ol>
+<div class="signs">
+<div><h3>Контроль потерян</h3><p>Трудно не начать, трудно остановиться, выходит больше, чем собирались.</p></div>
+<div><h3>Алкоголь важнее</h3><p>Он вытесняет дела и людей, и человек продолжает, несмотря на вред.</p></div>
+<div><h3>Тело привыкло</h3><p>Растёт доза, а без алкоголя становится плохо: это синдром отмены.</p></div>
+</div>
+<p class="note">Врачи говорят о зависимости, когда есть хотя бы два признака из этих трёх. Диагноз ставит только врач.</p>
+</div></section>
+
+<style>
+#sos{background:var(--y)}
+#sos .g{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,72px);margin-top:52px}
+#sos ul{margin:18px 0 0;padding:0;list-style:none;font-size:19px}#sos li{padding:12px 0;border-top:3px solid var(--k)}
+.tel{background:var(--k);color:#fff;padding:28px}.tel .big{font-size:clamp(110px,15vw,200px);line-height:.8;color:var(--y);text-decoration:none;display:block;margin-bottom:18px}
+.tel p+p{margin-top:14px}.hard{margin-top:56px;background:var(--r);color:#fff;padding:clamp(24px,4vw,48px)}.hard h3{font-size:clamp(38px,5vw,64px)}.hard p{margin-top:16px;font-size:18px}
+@media(max-width:800px){#sos .g{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="sos"><div class="in">
+<h2>Когда звонить сразу</h2>
+<div class="g"><div><p class="lead" style="margin:0">Хватит одного признака. Ждать остальных или «пусть проспится» нельзя: алкоголь всасывается и во сне.</p>
+<ul><li>Человека не получается разбудить</li><li>Дышит реже 8 раз в минуту или с паузами дольше 10 секунд</li><li>Судороги, рвота в полусне, сильная спутанность</li><li>Кожа синеватая, серая, бледная или холодная</li></ul></div>
+<div class="tel"><a class="big" href="tel:103">103</a><p>Скорая помощь в Узбекистане и России. В других странах номер свой, во многих работает 112.</p><p>До приезда врачей не оставляй человека одного. Если лежит, поверни на бок. Кофе и холодный душ не помогают.</p></div></div>
+<div class="hard"><h3>Если пить каждый день, резко бросать опасно</h3><p>При сильной зависимости резкий отказ может вызвать судороги и алкогольный делирий, это угрожает жизни. Сначала к врачу-наркологу: он поможет прекратить безопасно, с наблюдением и лекарствами.</p></div>
+</div></section>
+
+<style>
+#you .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,96px);align-items:center}
+#you figure{margin:0;position:relative;max-width:440px;width:100%}
+#you img{display:block;width:100%;height:auto;aspect-ratio:232/400;object-fit:cover;object-position:50% 0}
+#you ul{list-style:none;margin:32px 0 0;padding:0;font:800 clamp(30px,3.4vw,46px)/1.05 "Fira Sans Extra Condensed",Impact,sans-serif}
+#you li{padding:14px 0;border-top:4px solid var(--k)}
+@media(max-width:760px){#you .in{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--k);color:#fff}footer .in{padding-block:56px;font-size:15px;display:grid;gap:14px}footer p{max-width:80ch}
+</style>
+<section id="you"><div class="in">
+<figure><img src="lailo.jpg" alt="Лайло вечером на улице, в очках и бордовом топе" width="696" height="1290" loading="lazy"></figure>
+<div><h2>Лайло, береги себя</h2>
+<p class="lead">Отказаться можно за любым столом и в любую минуту. Объяснять причину никому не нужно. Вот фразы, которых достаточно:</p>
+<ul><li>«Нет, спасибо»</li><li>«Я сегодня без алкоголя»</li><li>«Мне и так хорошо»</li></ul>
+<p class="lead">А если когда-нибудь станет трудно, тебе или кому-то рядом, зависимость лечится. Начать можно с разговора с близким или с врачом.</p></div>
+</div></section>
+<div class="band" aria-hidden="true"></div>
+</main>
+<footer><div class="in"><p>Источники: <a href="https://www.who.int/ru/news-room/fact-sheets/detail/alcohol">ВОЗ, «Алкоголь»</a>, <a href="https://www.who.int/europe/news-room/fact-sheets/item/alcohol-use">Европейское бюро ВОЗ</a>, <a href="https://www.mayoclinic.org/diseases-conditions/alcohol-poisoning/symptoms-causes/syc-20354386">Mayo Clinic, отравление алкоголем</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10168177/">МКБ-11, критерии зависимости</a>, <a href="https://medlineplus.gov/ency/article/000944.htm">MedlinePlus</a>.</p><p>Сайт рассказывает о рисках и не заменяет консультацию врача.</p></div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ss=(a,b,x)=>{x=clamp((x-a)/(b-a));return x*x*(3-2*x)};
+const tape='<b>TOP DANGER</b><i></i><b>KEEP OUT</b><i></i>'.repeat(9);
+$$('.tp,.band').forEach(e=>e.innerHTML=tape);
+
+/* ---------- обложка ---------- */
+const cover=$('#cover'),cv=$('#cv');let open=false;
+const D='"Fira Sans Extra Condensed",Impact,sans-serif';
+function drawCover(){
+  if(open)return;
+  const W=innerWidth,H=cover.clientHeight||innerHeight,q=Math.min(devicePixelRatio||1,3840/Math.max(W,H));
+  cv.width=W*q;cv.height=H*q;const c=cv.getContext('2d');c.scale(q,q);
+  const m=Math.min(W,H),Y='#ffd000',K='#141414',R='#e0061c';
+  c.fillStyle=Y;c.fillRect(0,0,W,H);
+  // крест
+  const t=m*.29,a=clamp(Math.atan2(H,W),.35,1.2)<.75?.75:clamp(Math.atan2(H,W),.35,1.2),L=Math.hypot(W,H);
+  for(const s of[-1,1]){c.save();c.translate(W/2,H/2);c.rotate(a*s);
+    c.shadowColor='rgba(60,0,0,.45)';c.shadowBlur=m*.05*q;c.shadowOffsetY=m*.015*q;
+    const g=c.createLinearGradient(0,-t/2,0,t/2);g.addColorStop(0,'#ff3a3f');g.addColorStop(.1,R);g.addColorStop(.88,R);g.addColorStop(1,'#96000f');
+    c.fillStyle=g;c.fillRect(-L,-t/2,L*2,t);c.restore()}
+  // надписи
+  const fit=(s,w,max)=>{c.font=`900 100px ${D}`;return Math.min(max,w/c.measureText(s).width*100)};
+  c.textAlign='center';c.textBaseline='alphabetic';
+  const band=(s,cy,w,max,r,bg,fg)=>{const f=fit(s,w,max),h=f*.94;c.save();c.translate(W/2,cy);c.rotate(r);
+    c.shadowColor='rgba(0,0,0,.35)';c.shadowBlur=18*q;c.shadowOffsetY=8*q;c.fillStyle=bg;c.fillRect(-W,-h/2,W*2,h);c.shadowColor='transparent';
+    c.font=`900 ${f}px ${D}`;c.fillStyle=fg;c.fillText(s,0,f*.33);c.restore();return h};
+  const f1=fit('KEEP OUT',W*.92,H*.33),f2=fit('Stop drinking, Лайло',W*.86,H*.145);
+  const h1=f1*.94,h2=f2*.94,top=H/2-(h1+h2)/2-H*.03;
+  band('KEEP OUT',top+h1/2,W*.92,H*.33,-.035,K,Y);
+  band('Stop drinking, Лайло',top+h1+h2*.62,W*.86,H*.145,.02,'#fff',K);
+  // подсказка
+  c.font='700 18px "Golos Text",Arial,sans-serif';const s='Нажми, чтобы открыть',w=c.measureText(s).width+52,y=H-Math.max(76,H*.1);
+  c.fillStyle=K;c.beginPath();c.roundRect(W/2-w/2,y,w,52,26);c.fill();c.fillStyle='#fff';c.fillText(s,W/2,y+32);
+}
+drawCover();addEventListener('resize',drawCover);
+Promise.all([document.fonts.load(`900 40px ${D}`,'KEEP Лайло'),document.fonts.load('700 18px "Golos Text"','Нажми')]).then(drawCover,()=>{});
+
+const FS=`precision highp float;uniform sampler2D T;uniform float p,t,A;uniform vec2 c;varying vec2 v;
+float h(float n){return fract(sin(n*127.1)*43758.5);}
+float n1(float x){float i=floor(x),f=fract(x);f=f*f*(3.-2.*f);return mix(h(i),h(i+1.),f);}
+float n2(vec2 q){vec2 i=floor(q),f=fract(q);f=f*f*(3.-2.*f);float a=i.x+i.y*57.;return mix(mix(h(a),h(a+1.),f.x),mix(h(a+57.),h(a+58.),f.x),f.y);}
+float fall(float x){float X=x*A;float k=n1(X*3.1+4.)*.55+n1(X*8.+9.)*.3+n1(X*19.)*.15;
+  float d=max(0.,p*1.9-k*.85);return d*d*.75+d*.12;}
+float hf(vec2 q){float d=fall(q.x);vec2 s=vec2(q.x*A*7.,(q.y-d*.8)*2.2);
+  return n2(s+vec2(0.,-t*.9))*.65+n2(s*2.3+vec2(3.,-t*1.6))*.35;}
+void main(){vec2 q=v;float d=fall(q.x),e=q.y-d;
+  if(e<0.){gl_FragColor=vec4(0.);return;}
+  float w=smoothstep(0.,.22,p);vec2 E=vec2(.004,0.);float h0=hf(q);
+  vec2 g=vec2(hf(q+E.xy)-h0,hf(q+E.yx)-h0)/E.x;
+  float r=distance((q-c)*vec2(A,1.),vec2(0.)),R=p*2.6,rg=exp(-pow((r-R)*9.,2.))*(1.-smoothstep(.0,.55,p));
+  vec2 dir=normalize((q-c)*vec2(A,1.)+1e-4);
+  float slope=(fall(q.x+.004)-fall(q.x-.004))/.008/A;
+  float edge=exp(-e*26.)*w;
+  vec2 u=vec2(q.x,q.y-d*.86);u+=-vec2(g.x/A/A,g.y)*.0032*w-dir*vec2(1./A,1.)*rg*.025;u.x+=clamp(slope,-3.,3.)*edge*.02/A;u.y+=edge*.03;
+  vec3 col=texture2D(T,clamp(u,0.,1.)).rgb;
+  vec3 N=normalize(vec3(-vec2(g.x/A,g.y)*.16*w-dir*rg*.8+vec2(clamp(slope,-3.,3.)*.6,-1.4)*edge,1.));
+  float sp=pow(max(dot(N,normalize(vec3(-.35,-.55,.9))),0.),46.)*w*.75;
+  col*=1.-.3*edge+.12*N.y*w;col+=sp;
+  float a=smoothstep(0.,.004,e);gl_FragColor=vec4(col*a,a);}`;
+function pour(x,y,done){
+  const G=document.createElement('canvas');G.width=Math.min(cv.width,1920);G.height=Math.round(G.width*cv.height/cv.width);
+  const g=G.getContext('webgl',{alpha:true,premultipliedAlpha:true});if(!g)return false;
+  const P=g.createProgram();for(const[k,s]of[[g.VERTEX_SHADER,'attribute vec2 a;varying vec2 v;void main(){v=vec2(a.x*.5+.5,.5-a.y*.5);gl_Position=vec4(a,0.,1.);}'],[g.FRAGMENT_SHADER,FS]]){const o=g.createShader(k);g.shaderSource(o,s);g.compileShader(o);g.attachShader(P,o)}
+  g.linkProgram(P);if(!g.getProgramParameter(P,g.LINK_STATUS))return false;g.useProgram(P);
+  g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),g.STATIC_DRAW);g.enableVertexAttribArray(0);g.bindAttribLocation(P,0,'a');const l=g.getAttribLocation(P,'a');g.enableVertexAttribArray(l);g.vertexAttribPointer(l,2,g.FLOAT,false,0,0);
+  g.bindTexture(g.TEXTURE_2D,g.createTexture());for(const[k,v]of[[g.TEXTURE_WRAP_S,g.CLAMP_TO_EDGE],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE],[g.TEXTURE_MIN_FILTER,g.LINEAR]])g.texParameteri(g.TEXTURE_2D,k,v);
+  try{const mx=g.getParameter(g.MAX_TEXTURE_SIZE);let src=cv;if(Math.max(cv.width,cv.height)>mx){src=document.createElement('canvas');const k=mx/Math.max(cv.width,cv.height);src.width=cv.width*k;src.height=cv.height*k;src.getContext('2d').drawImage(cv,0,0,src.width,src.height)}
+  g.texImage2D(g.TEXTURE_2D,0,g.RGBA,g.RGBA,g.UNSIGNED_BYTE,src)}catch(e){return false}
+  const U=n=>g.getUniformLocation(P,n);g.uniform1f(U('A'),G.width/G.height);g.uniform2f(U('c'),x,y);g.viewport(0,0,G.width,G.height);
+  const up=U('p'),ut=U('t');const paint=s=>{g.uniform1f(up,s/3.1);g.uniform1f(ut,s);g.drawArrays(g.TRIANGLES,0,3)};
+  paint(0);cover.append(G);cover.classList.add('flow');cv.remove();
+  window.__pour=paint;let t0;const go=t=>{t0??=t;const s=(t-t0)/1000;if(s>3.1)return done();paint(s);requestAnimationFrame(go)};
+  if(!window.__hold)requestAnimationFrame(go);return true}
+cover.addEventListener('click',e=>{if(open)return;open=true;
+  const kb=!e.clientX&&!e.clientY;scrollTo(0,0);document.body.classList.remove('shut');
+  const done=()=>cover.remove();
+  if(calm||!pour(kb?.5:e.clientX/innerWidth,kb?.5:e.clientY/innerHeight,done))done();size()});
+
+/* ---------- бутылка ---------- */
+const N=84,im=[],b=$('#b'),cx=b.getContext('2d'),scene=$('#scene'),tps=$$('.tp'),st=$('#stop');
+const cap=[['#c0',-1,-.5,.1,.17],['#c1',.2,.27,.4,.47],['#c2',.51,.58,.7,.76]].map(([s,...r])=>[$(s),r]);
+let W=0,H=0,q=1,last=-1,hi={};
+const order=[0,83];for(let s=16;s>=1;s/=2)for(let i=0;i<N;i+=s)if(!order.includes(i))order.push(i);
+let nx=0;const pull=()=>{if(nx>=order.length)return;const i=order[nx++],o=new Image;o.onload=()=>{o.decode?.().catch(()=>{}).finally(()=>{im[i]=o;last=-1;tick();pull()})};o.onerror=pull;o.src=`f/${String(i).padStart(3,'0')}.webp`};
+for(let i=0;i<6;i++)pull();
+addEventListener('load',()=>{for(const i of[0,83]){const o=new Image;o.onload=()=>{hi[i]=o;last=-1;tick()};o.src=`f/hi${i}.webp`}});
+function size(){W=b.clientWidth;H=b.clientHeight;q=Math.min(devicePixelRatio||1,2.5);b.width=W*q;b.height=H*q;last=-1;tick()}
+function tick(){
+  const p=clamp(-scene.getBoundingClientRect().top/(scene.offsetHeight-innerHeight));
+  const f=Math.round(clamp(p/.86)*(N-1)),phone=W<=760;
+  if(f!==last){let k=0;while(k<N&&!im[f-k]&&!im[f+k])k++;const o=hi[f]||im[f-k]||im[f+k];
+    if(o){last=f;const s=(phone?Math.min(W*1.1,H*.7):Math.min(H*.98,W*.8))*q;cx.clearRect(0,0,b.width,b.height);cx.imageSmoothingQuality='high';cx.drawImage(o,(b.width-s)/2,(phone?H*.45:H*.5)*q-s/2,s,s)}}
+  st.style.transform=`translateY(${-ss(.06,.3,p)*105}%)`;
+  for(const[e,[a,c,d,g]]of cap){const o=ss(a,c,p)*(1-ss(d,g,p));e.style.opacity=o;e.style.visibility=o<.01?'hidden':'visible'}
+  tps.forEach((e,i)=>{const o=1-ss(.74+i*.035,.86+i*.035,p),d=+e.dataset.d;e.style.top=e.dataset.y+'%';e.style.transform=`translateY(-50%) rotate(${e.dataset.r}deg) translateX(${o*d*125-(1-o)*0}vw)`;e.style.visibility=o>.999?'hidden':'visible'});
+}
+let rq=0;addEventListener('scroll',()=>{rq||=requestAnimationFrame(()=>{rq=0;tick()})},{passive:true});
+addEventListener('resize',size);size();
+}
+</script>
+</body></html>
